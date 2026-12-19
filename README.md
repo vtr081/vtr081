@@ -4,7 +4,7 @@
 
 ###
 
-<h1 data-importer="text" align="center">Olá! seja bem-vindo()</h1>
+<h1 data-importer="text" align="center">Olá! seja bem-vindo(a)</h1>
 
 ###
 
